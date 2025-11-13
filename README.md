@@ -9,3 +9,8 @@ docker run -d  -e POSTGRES_PASSWORD=sifra -v C:\Users\Win11\workspace\202526_OAS
 
 ## Zadatak 18:
 docker exec -it baza psql -U postgres -c "CREATE USER app WITH PASSWORD 'app123';"
+
+## Zadatak 19:
+docker container stop baza
+docker ps
+###baza nije na listi aktivnih
