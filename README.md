@@ -18,3 +18,5 @@ docker ps
 ## Zadatak 20
 docker run --name baza1  -e POSTGRES_PASSWORD=sifra  -e POSTGRES_HOST_AUTH_METHOD=trust  -d postgres:15.6
 
+## Zadatak 21
+
