@@ -14,3 +14,6 @@ docker exec -it baza psql -U postgres -c "CREATE USER app WITH PASSWORD 'app123'
 docker container stop baza
 docker ps
 ###baza nije na listi aktivnih
+
+## Zadatak 20:
+docker run --name baza1  -e POSTGRES_PASSWORD=sifra  -e POSTGRES_HOST_AUTH_METHOD=trust  -d postgres:15.6
